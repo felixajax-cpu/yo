@@ -1,0 +1,32 @@
+body{
+    background-color: dimgrey;
+}
+.padre{
+    background-color: slategrey;
+    padding: 5px;
+}
+.titulo,.contedido,.pie{
+    background-color: snow;
+    margin: 5px;
+    padding: 5px;
+}
+.foto{
+    width: 50%;
+    height: 60%;
+}
+img{
+    width: 50%;
+    height: 50%;
+}
+.texto{
+    background-color: rgb(160, 152, 152);
+    width: 50%;
+    height: 60%;
+    padding: 5px;
+}
+.contedido{
+    display: flex;
+}
+.titulo, .pie{
+    text-align: center;
+}
